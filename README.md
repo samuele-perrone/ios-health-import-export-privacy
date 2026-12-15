@@ -11,7 +11,7 @@ private repository.
 ## Live URL
 
 ```
-https://sam-perrone.github.io/ios-health-import-export-privacy/
+https://samuele-perrone.github.io/ios-health-import-export-privacy/
 ```
 
 ## Publishing
